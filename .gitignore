@@ -1,0 +1,64 @@
+# Build directories
+build/
+cmake_build/
+out/
+.vscode/
+.vs/
+
+# Compiled files
+*.o
+*.a
+*.so
+*.dylib
+*.dll
+*.exe
+*.bin
+*.out
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+*.cmake
+
+# IDE and editor files
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.iml
+*.sublime-workspace
+
+# VS Code
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+pip-log.txt
+
+# Test results
+*.gcov
+*.gcda
+*.gcno
+coverage/
+lcov.info
+
+# Package managers
+vcpkg_installed/
+conan/
+
+# OS
+Thumbs.db
+.DS_Store
